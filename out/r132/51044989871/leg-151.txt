@@ -1,0 +1,6 @@
+LEGIP 151 20.49.15.6
+LEG 151 ATT 0 INC rc=255 dt=0.2 user=root OUT kex_exchange_identification: read: Connection reset by peer
+LEG 151 ATT 1 DEN rc=255 dt=5.2 user=root OUT root@76.13.167.31: Permission denied (publickey,password).
+LEG 151 ATT 2 DEN rc=255 dt=5.2 user=root OUT root@76.13.167.31: Permission denied (publickey,password).
+LEG 151 ATT 3 DEN rc=255 dt=3.1 user=root OUT root@76.13.167.31: Permission denied (publickey,password).
+LEG 151 ATT 4 DEN rc=255 dt=5.5 user=root OUT root@76.13.167.31: Permission denied (publickey,password).
