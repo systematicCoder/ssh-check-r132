@@ -1,0 +1,5 @@
+LEGIP 63 57.151.108.172
+LEG 63 ATT 0 DEN rc=255 dt=3.2 user=root OUT root@76.13.167.31: Permission denied (publickey,password).
+LEG 63 ATT 1 DEN rc=255 dt=5.2 user=root OUT root@76.13.167.31: Permission denied (publickey,password).
+LEG 63 ATT 2 DEN rc=255 dt=3.1 user=root OUT root@76.13.167.31: Permission denied (publickey,password).
+LEG 63 ATT 3 DEN rc=255 dt=5.2 user=root OUT root@76.13.167.31: Permission denied (publickey,password).
