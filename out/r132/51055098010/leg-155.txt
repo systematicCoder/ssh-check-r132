@@ -1,0 +1,9 @@
+LEGIP 155 74.159.87.113
+LEG 155 ATT 0 DEN rc=255 dt=3.5 user=root OUT root@76.13.167.31: Permission denied (publickey,password).
+LEG 155 ATT 1 DEN rc=255 dt=3.4 user=root OUT root@76.13.167.31: Permission denied (publickey,password).
+LEG 155 ATT 2 DEN rc=255 dt=3.5 user=root OUT root@76.13.167.31: Permission denied (publickey,password).
+LEG 155 ATT 3 DEN rc=255 dt=3.5 user=root OUT root@76.13.167.31: Permission denied (publickey,password).
+LEG 155 ATT 4 DEN rc=255 dt=5.5 user=root OUT root@76.13.167.31: Permission denied (publickey,password).
+LEG 155 ATT 5 DEN rc=255 dt=3.4 user=root OUT root@76.13.167.31: Permission denied (publickey,password).
+LEG 155 ATT 6 DEN rc=255 dt=3.4 user=root OUT root@76.13.167.31: Permission denied (publickey,password).
+LEG 155 ATT 7 DEN rc=255 dt=5.5 user=root OUT root@76.13.167.31: Permission denied (publickey,password).
