@@ -1,0 +1,9 @@
+LEGIP 104 172.132.53.61
+LEG 104 ATT 0 DEN rc=255 dt=4.2 user=root OUT root@92.113.34.9: Permission denied (publickey,password).
+LEG 104 ATT 1 DEN rc=255 dt=4.2 user=root OUT root@92.113.34.9: Permission denied (publickey,password).
+LEG 104 ATT 2 INC rc=255 dt=0.3 user=root OUT kex_exchange_identification: read: Connection reset by peer
+LEG 104 ATT 3 DEN rc=255 dt=4.2 user=root OUT root@92.113.34.9: Permission denied (publickey,password).
+LEG 104 ATT 4 DEN rc=255 dt=4.2 user=root OUT root@92.113.34.9: Permission denied (publickey,password).
+LEG 104 ATT 5 DEN rc=255 dt=4.2 user=root OUT root@92.113.34.9: Permission denied (publickey,password).
+LEG 104 ATT 6 DEN rc=255 dt=4.2 user=root OUT root@92.113.34.9: Permission denied (publickey,password).
+LEG 104 ATT 7 DEN rc=255 dt=4.2 user=root OUT root@92.113.34.9: Permission denied (publickey,password).
