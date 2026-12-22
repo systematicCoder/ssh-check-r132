@@ -1,0 +1,6 @@
+LEGIP 65 20.161.70.63
+LEG 65 ATT 0 DEN rc=255 dt=3.2 user=root OUT root@76.13.167.31: Permission denied (publickey,password).
+LEG 65 ATT 1 DEN rc=255 dt=3.1 user=root OUT root@76.13.167.31: Permission denied (publickey,password).
+LEG 65 ATT 2 INC rc=255 dt=0.2 user=root OUT kex_exchange_identification: read: Connection reset by peer
+LEG 65 ATT 3 DEN rc=255 dt=5.2 user=root OUT root@76.13.167.31: Permission denied (publickey,password).
+LEG 65 ATT 4 DEN rc=255 dt=3.1 user=root OUT root@76.13.167.31: Permission denied (publickey,password).
