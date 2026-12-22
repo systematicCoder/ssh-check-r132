@@ -1,0 +1,9 @@
+LEGIP 158 52.234.2.54
+LEG 158 ATT 0 DEN rc=255 dt=4.4 user=root OUT root@92.113.34.9: Permission denied (publickey,password).
+LEG 158 ATT 1 DEN rc=255 dt=4.3 user=root OUT root@92.113.34.9: Permission denied (publickey,password).
+LEG 158 ATT 2 DEN rc=255 dt=4.3 user=root OUT root@92.113.34.9: Permission denied (publickey,password).
+LEG 158 ATT 3 DEN rc=255 dt=4.3 user=root OUT root@92.113.34.9: Permission denied (publickey,password).
+LEG 158 ATT 4 DEN rc=255 dt=4.3 user=root OUT root@92.113.34.9: Permission denied (publickey,password).
+LEG 158 ATT 5 DEN rc=255 dt=4.4 user=root OUT root@92.113.34.9: Permission denied (publickey,password).
+LEG 158 ATT 6 DEN rc=255 dt=4.6 user=root OUT root@92.113.34.9: Permission denied (publickey,password).
+LEG 158 ATT 7 INC rc=255 dt=0.3 user=root OUT 
