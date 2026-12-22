@@ -1,0 +1,6 @@
+LEGIP 36 20.161.62.154
+LEG 36 ATT 0 INC rc=255 dt=8.0 user=root OUT ssh: connect to host 76.13.167.31 port 22: Connection timed out
+LEG 36 ATT 1 INC rc=255 dt=8.0 user=root OUT ssh: connect to host 76.13.167.31 port 22: Connection timed out
+LEG 36 ATT 2 INC rc=255 dt=8.0 user=root OUT ssh: connect to host 76.13.167.31 port 22: Connection timed out
+LEG 36 ATT 3 INC rc=255 dt=8.0 user=root OUT ssh: connect to host 76.13.167.31 port 22: Connection timed out
+LEG 36 ATT 4 INC rc=255 dt=8.0 user=root OUT ssh: connect to host 76.13.167.31 port 22: Connection timed out
