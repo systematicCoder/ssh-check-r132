@@ -1,0 +1,9 @@
+LEGIP 33 20.120.158.203
+LEG 33 ATT 0 DEN rc=255 dt=4.5 user=root OUT root@92.113.34.9: Permission denied (publickey,password).
+LEG 33 ATT 1 INC rc=255 dt=0.4 user=root OUT 
+LEG 33 ATT 2 DEN rc=255 dt=4.5 user=root OUT root@92.113.34.9: Permission denied (publickey,password).
+LEG 33 ATT 3 DEN rc=255 dt=4.5 user=root OUT root@92.113.34.9: Permission denied (publickey,password).
+LEG 33 ATT 4 DEN rc=255 dt=4.5 user=root OUT root@92.113.34.9: Permission denied (publickey,password).
+LEG 33 ATT 5 DEN rc=255 dt=4.5 user=root OUT root@92.113.34.9: Permission denied (publickey,password).
+LEG 33 ATT 6 DEN rc=255 dt=4.5 user=root OUT root@92.113.34.9: Permission denied (publickey,password).
+LEG 33 ATT 7 DEN rc=255 dt=4.5 user=root OUT root@92.113.34.9: Permission denied (publickey,password).
